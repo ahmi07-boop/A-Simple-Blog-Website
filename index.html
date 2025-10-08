@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Blog</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">My Blog</h1>
+      <input type="text" id="searchInput" placeholder="Search posts..." />
+    </nav>
+  </header>
+
+  <!-- Add/Edit Post Form -->
+  <section class="container">
+    <h2 id="formHeading">Add a New Post</h2>
+    <form id="postForm">
+      <input type="hidden" id="postId" />
+      <input type="text" id="title" placeholder="Post title" required />
+      <textarea id="content" placeholder="Post content" rows="4" required></textarea>
+      <input type="file" id="image" accept="image/*" />
+      <button type="submit" id="submitBtn">Add Post</button>
+      <button type="button" id="cancelEditBtn" style="display:none;">Cancel Edit</button>
+    </form>
+  </section>
+
+  <!-- Blog Posts -->
+  <main class="container">
+    <h2>All Blog Posts</h2>
+    <div id="postsContainer"></div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 My Blog | Built with ❤️ using HTML, CSS & JS</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
